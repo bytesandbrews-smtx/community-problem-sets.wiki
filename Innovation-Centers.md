@@ -1,4 +1,5 @@
 # Innovation Hubs
+This is a collected list of innovation hubs around the USA.
 
 ## The ClubHouse: Augusta, GA
 Augusta, GA has an innovation center called The ClubHouse and an organization called HackAugusta who's mission is to inspire ideas, build companies, and create community by connecting learners and leaders in technology, business, and design.
