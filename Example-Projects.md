@@ -13,3 +13,11 @@ Geekdom is an environment to cultivate, shape, and grow startups at any level. [
 ## Spark Plaza: Johnson City, TN
 http://sparkplaza.com/
 Spark Plaza is an all-inclusive, shared office space. They host events and foster community innovation and creative expression.
+
+## Capitol Factory: Austin, TX
+https://www.capitalfactory.com/
+Working at Capital Factory is about being part of a community. We meet the best entrepreneurs in Texas and introduce them to their first investors, employees, mentors, and customers.
+
+We serve startups in all stages. From first time entrepreneurs, to late stage tech companies. No matter where you are at in your entrepreneurial journey, we can help you get to the next level.
+
+They have a rich partnership network and direct ties into Government contracting with the DOD.
