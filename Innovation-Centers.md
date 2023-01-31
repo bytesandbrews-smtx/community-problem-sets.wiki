@@ -1,6 +1,6 @@
 # Overview
 This is a collected list of innovation hubs around the USA.
-## Slash: San Marcos, TX
+## Splash: San Marcos, TX
 https://www.splashcoworking.com/
 
 Splash Coworking in San Marcos makes it easy for freelancers, remote workers, entrepreneurs, and local businesses to get work done. Come take the plunge and we’ll give you a free day to try us out!
